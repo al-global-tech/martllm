@@ -1,17 +1,17 @@
-# Installing the UberLLM MCP server (for AI agents such as Cline)
+# Installing the MartLLM MCP server (for AI agents such as Cline)
 
-UberLLM's MCP server is hosted. There is nothing to clone, build, install or run
+MartLLM's MCP server is hosted. There is nothing to clone, build, install or run
 locally: you only add one entry to the client's MCP settings.
 
-- URL: `https://api.uberllm.dev/mcp`
+- URL: `https://api.martllm.com/mcp`
 - Transport: Streamable HTTP (not SSE)
 - Auth: header `Authorization: Bearer <key>`. Keys start with `ull_`.
 
 ## 1. Get the user's API key
 
-Ask the user for their UberLLM API key. If they have none: sign in at
-<https://uberllm.dev> (email code, no password), add credit, then create a key
-in **Dashboard → Keys** (<https://uberllm.dev/dashboard/keys>). Never print the
+Ask the user for their MartLLM API key. If they have none: sign in at
+<https://martllm.com> (email code, no password), add credit, then create a key
+in **Dashboard → Keys** (<https://martllm.com/dashboard/keys>). Never print the
 key back in chat or logs.
 
 ## 2. Add the server
@@ -26,7 +26,7 @@ connection fails.
   "mcpServers": {
     "uberllm": {
       "type": "streamableHttp",
-      "url": "https://api.uberllm.dev/mcp",
+      "url": "https://api.martllm.com/mcp",
       "headers": { "Authorization": "Bearer ull_..." },
       "disabled": false
     }
@@ -52,4 +52,4 @@ sent; if it answers that the key is not valid, ask the user to check it in
 `list_models`, `get_model`, `quote` (prices a request, spends nothing),
 `generate_image`, `edit_image`, `start_video`, `get_job`, `wait_job`,
 `balance`. A tool call is billed exactly like the same API request; a request
-that fails costs nothing. Reference: <https://uberllm.dev/docs/mcp>
+that fails costs nothing. Reference: <https://martllm.com/docs/mcp>

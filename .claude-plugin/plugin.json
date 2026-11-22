@@ -1,16 +1,16 @@
 {
   "name": "uberllm",
-  "displayName": "UberLLM",
+  "displayName": "MartLLM",
   "version": "1.0.0",
-  "description": "UberLLM MCP server (make images and videos, price requests, list models, read your balance) and a skill for setting up UberLLM's OpenAI- and Anthropic-compatible API.",
+  "description": "MartLLM MCP server (make images and videos, price requests, list models, read your balance) and a skill for setting up MartLLM's OpenAI- and Anthropic-compatible API.",
   "author": {
-    "name": "UberLLM",
+    "name": "MartLLM",
     "email": "support@uberllm.dev",
-    "url": "https://uberllm.dev"
+    "url": "https://martllm.com"
   },
-  "homepage": "https://uberllm.dev/docs/mcp",
-  "privacyPolicyUrl": "https://uberllm.dev/privacy",
-  "repository": "https://github.com/PSA-Team-source/uberllm",
+  "homepage": "https://martllm.com/docs/mcp",
+  "privacyPolicyUrl": "https://martllm.com/privacy",
+  "repository": "https://github.com/al-global-tech/martllm",
   "license": "MIT",
   "icon": "./assets/icon.png",
   "keywords": [
@@ -27,8 +27,8 @@
   "userConfig": {
     "api_key": {
       "type": "string",
-      "title": "UberLLM API key",
-      "description": "Your ull_... key from https://uberllm.dev/dashboard/keys. The MCP server sends it as Authorization: Bearer. Leave empty to set it later with: claude plugin configure uberllm",
+      "title": "MartLLM API key",
+      "description": "Your ull_... key from https://martllm.com/dashboard/keys. The MCP server sends it as Authorization: Bearer. Leave empty to set it later with: claude plugin configure uberllm",
       "sensitive": true
     }
   },

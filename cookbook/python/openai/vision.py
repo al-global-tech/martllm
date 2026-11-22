@@ -23,7 +23,7 @@ client = OpenAI(
 )
 
 source = sys.argv[1] if len(sys.argv) > 1 else (
-    "https://raw.githubusercontent.com/PSA-Team-source/uberllm/main/assets/icon.png"
+    "https://raw.githubusercontent.com/al-global-tech/martllm/main/assets/icon.png"
 )
 if source.startswith("https://"):
     image_url = source

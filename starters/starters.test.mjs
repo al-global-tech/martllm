@@ -1,6 +1,6 @@
 // node starters.test.mjs          every starter has what the README promises
 // node starters.test.mjs --live   also: the badge and every public link answer
-// (run --live after the folder is pushed to github.com/PSA-Team-source/uberllm and
+// (run --live after the folder is pushed to github.com/al-global-tech/martllm and
 // before the docs page that links to it ships)
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
@@ -9,8 +9,8 @@ import { fileURLToPath } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const read = (...p) => readFileSync(join(root, ...p), 'utf8');
-const REPO = 'https://github.com/PSA-Team-source/uberllm/tree/main/starters';
-const BADGE = /https:\/\/api\.uberllm\.dev\/api\/v1\/public\/badge\/([a-z0-9.-]+\/[a-z0-9.-]+)\.svg/g;
+const REPO = 'https://github.com/al-global-tech/martllm/tree/main/starters';
+const BADGE = /https:\/\/api\.(uberllm\.dev|martllm\.com)\/api\/v1\/public\/badge\/([a-z0-9.-]+\/[a-z0-9.-]+)\.svg/g;
 // smoke = the command the README names; pins = the file whose versions must be exact
 const STARTERS = {
   'nextjs-ai-sdk-chat': { smoke: 'smoke.test.mts', pins: 'package.json', lock: true },
@@ -31,8 +31,8 @@ const walk = (dir) =>
 // from someone's README is counted as badge traffic (docs/embed.md, web/lib/embed.ts badgeMarkdown).
 const BADGE_UTM = 'utm_source=embed&utm_medium=referral&utm_campaign=price-badge';
 function badgeLinksCounted(text, where) {
-  for (const [, id] of text.matchAll(BADGE)) {
-    const page = `https://uberllm.dev/models/${id}?`;
+  for (const [, host, id] of text.matchAll(BADGE)) {
+    const page = `https://${host}/models/${id}?`;
     const md = text.includes(`${id}.svg)](${page}${BADGE_UTM})`);
     const html = text.includes(`<a href="${page}${BADGE_UTM.replaceAll('&', '&amp;')}"`);
     assert.ok(md || html, `${where}: the ${id} badge links to its model page with ${BADGE_UTM}`);
@@ -54,7 +54,7 @@ for (const [name, s] of Object.entries(STARTERS)) {
   badgeLinksCounted(readme, `${name}/README.md`);
   assert.match(readme, /## Quick start\n\n1\. [^]+\n2\. [^]+\n3\. /, `${name}: README has a 3-step quick start`);
   assert.ok(!/\n4\. /.test(readme.split('## Quick start')[1].split('\n## ')[0]), `${name}: quick start is 3 steps`);
-  assert.ok(readme.includes(`npx degit PSA-Team-source/uberllm/starters/${name} `), `${name}: copy command names this folder`);
+  assert.ok(readme.includes(`npx degit al-global-tech/martllm/starters/${name} `), `${name}: copy command names this folder`);
   assert.ok(existsSync(at(s.smoke)) && readme.includes(s.smoke), `${name}: smoke test exists and the README names it`);
 
   // Each starter is copied by itself (degit), so it carries its own .gitignore

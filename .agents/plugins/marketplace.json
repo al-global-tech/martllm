@@ -1,6 +1,6 @@
 {
   "name": "uberllm",
-  "interface": { "displayName": "UberLLM" },
+  "interface": { "displayName": "MartLLM" },
   "plugins": [
     {
       "name": "uberllm",

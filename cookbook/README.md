@@ -1,25 +1,25 @@
-# UberLLM Cookbook
+# MartLLM Cookbook
 
-Runnable examples for calling [UberLLM](https://uberllm.dev) from the SDKs and
+Runnable examples for calling [MartLLM](https://martllm.com) from the SDKs and
 frameworks people already use: OpenAI and Anthropic SDKs, LangChain, LlamaIndex,
 LiteLLM, Pydantic AI, CrewAI, Instructor, DSPy, the Vercel AI SDK, Mastra, Go,
 Rust, Java (Spring AI), .NET and curl. Also images, video, music and speech.
 
-UberLLM is one API key for chat, image, video, music and speech models. It speaks
+MartLLM is one API key for chat, image, video, music and speech models. It speaks
 the OpenAI and the Anthropic wire formats, so the change in each example is the
 base URL and the key:
 
 | Format | Base URL |
 |---|---|
-| OpenAI (`/chat/completions`, `/responses`, images, video, audio) | `https://api.uberllm.dev/v1` |
-| Anthropic (`/v1/messages`) | `https://api.uberllm.dev` |
+| OpenAI (`/chat/completions`, `/responses`, images, video, audio) | `https://api.martllm.com/v1` |
+| Anthropic (`/v1/messages`) | `https://api.martllm.com` |
 
 Models are sold by third-party providers, usually below list price. Live prices
-per model: <https://uberllm.dev/models>. A request that fails is not billed.
+per model: <https://martllm.com/models>. A request that fails is not billed.
 
 ## Setup
 
-1. Sign in at <https://uberllm.dev>, add credit (prepaid, from $5) and create a key
+1. Sign in at <https://martllm.com>, add credit (prepaid, from $5) and create a key
    under **Dashboard → API keys**. Keys start with `ull_`.
 2. Put it in your environment, never in code:
 
@@ -27,7 +27,7 @@ per model: <https://uberllm.dev/models>. A request that fails is not billed.
    export UBERLLM_API_KEY=ull_...
    ```
 
-Every example reads `UBERLLM_API_KEY` and sets the UberLLM base URL in code, so an
+Every example reads `UBERLLM_API_KEY` and sets the MartLLM base URL in code, so an
 `OPENAI_BASE_URL` or `OPENAI_API_KEY` in your shell is never used by mistake.
 Most examples take `UBERLLM_MODEL` to try another model; the default is
 `deepseek/deepseek-v4-flash`.
@@ -79,7 +79,7 @@ python openai/chat.py
 | [`typescript/openai/chat.ts`](typescript/openai/chat.ts) | OpenAI Node SDK: reply, cost, stream |
 | [`typescript/openai/tools.ts`](typescript/openai/tools.ts) | Tool calling loop |
 | [`typescript/anthropic/messages.ts`](typescript/anthropic/messages.ts) | Anthropic TypeScript SDK: reply and stream |
-| [`typescript/vercel-ai-sdk/provider.ts`](typescript/vercel-ai-sdk/provider.ts) | UberLLM provider via `@ai-sdk/openai-compatible` |
+| [`typescript/vercel-ai-sdk/provider.ts`](typescript/vercel-ai-sdk/provider.ts) | MartLLM provider via `@ai-sdk/openai-compatible` |
 | [`typescript/vercel-ai-sdk/generate.ts`](typescript/vercel-ai-sdk/generate.ts) | `generateText`, `streamText`, tools, `Output.object` |
 | [`typescript/vercel-ai-sdk/image.ts`](typescript/vercel-ai-sdk/image.ts) | `generateImage` |
 | [`typescript/langchain/chat.ts`](typescript/langchain/chat.ts) | LangChain.js: invoke, stream, tools, structured output |
@@ -92,8 +92,8 @@ npx tsx openai/chat.ts
 ```
 
 For the Vercel AI SDK there is also a ready provider package:
-[`ai-sdk-provider-uberllm`](https://github.com/PSA-Team-source/ai-sdk-provider-uberllm).
-For LangChain (Python): [`langchain-uberllm`](https://github.com/PSA-Team-source/langchain-uberllm).
+[`ai-sdk-provider-uberllm`](https://github.com/al-global-tech/ai-sdk-provider-uberllm).
+For LangChain (Python): [`langchain-uberllm`](https://github.com/al-global-tech/langchain-uberllm).
 
 ### Other languages
 
@@ -116,10 +116,10 @@ For LangChain (Python): [`langchain-uberllm`](https://github.com/PSA-Team-source
 - **Reasoning models.** Some models (DeepSeek V4 Flash among them) think before
   answering on the OpenAI format. Don't set a tiny `max_tokens` or the thinking
   can use it up. On the Anthropic format they only think when you send `thinking`.
-- **No embeddings endpoint.** UberLLM serves chat, image, video, music and speech.
+- **No embeddings endpoint.** MartLLM serves chat, image, video, music and speech.
   For RAG, pair it with any embedding model.
 - **Errors** are plain JSON with a `code` and a message that says what to do:
-  <https://uberllm.dev/docs/errors>.
+  <https://martllm.com/docs/errors>.
 
 ## Tested with
 
@@ -134,8 +134,8 @@ If an example stops working with a newer library version, please open an issue.
 
 ## Links
 
-- Docs: <https://uberllm.dev/docs> · OpenAPI spec: <https://uberllm.dev/openapi.json>
-- Models and live prices: <https://uberllm.dev/models>
+- Docs: <https://martllm.com/docs> · OpenAPI spec: <https://martllm.com/openapi.json>
+- Models and live prices: <https://martllm.com/models>
 - MCP server, Claude Code / Codex plugins and the agent skill: [the repository root](../README.md)
 - Support: support@uberllm.dev
 

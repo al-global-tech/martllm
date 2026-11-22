@@ -1,17 +1,19 @@
-<p align="center"><img src="logo.svg" width="64" height="64" alt="UberLLM"></p>
+<p align="center"><img src="logo.svg" width="64" height="64" alt="MartLLM"></p>
 
-# UberLLM
+# MartLLM
 
-[UberLLM](https://uberllm.dev) is an API marketplace for AI models: chat,
+*Formerly UberLLM: same service, same accounts and API keys. The old uberllm.dev addresses keep working.*
+
+[MartLLM](https://martllm.com) is an API marketplace for AI models: chat,
 image, video, music and speech. You call one OpenAI- and Anthropic-compatible
 API with one key. Each request is served by a third-party inference provider
 for that model, and costs what that provider charged for it.
 
-- No UberLLM fee on requests. Adding credit by card costs 5.5% + $0.50.
+- No MartLLM fee on requests. Adding credit by card costs 5.5% + $0.50.
 - Prepaid. Accounts start at $0; a request that fails is not billed.
-- Base URL: `https://api.uberllm.dev/v1` (OpenAI) or `https://api.uberllm.dev` (Anthropic).
-- Models and live prices: <https://uberllm.dev/models>
-- Docs: <https://uberllm.dev/docs>
+- Base URL: `https://api.martllm.com/v1` (OpenAI) or `https://api.martllm.com` (Anthropic).
+- Models and live prices: <https://martllm.com/models>
+- Docs: <https://martllm.com/docs>
 
 This repository holds the public tooling: plugins for Claude Code and Codex, a
 Gemini CLI extension,
@@ -20,27 +22,27 @@ copy-paste setup for SDKs and MCP clients.
 
 ## Get a key
 
-Sign in at <https://uberllm.dev> with your email (a code is sent, no password),
+Sign in at <https://martllm.com> with your email (a code is sent, no password),
 add credit, and create a key in **Dashboard → Keys**. Keys start with `ull_`.
 
 ## Install in your coding agent
 
 This repository is a Claude Code plugin, a Codex plugin, a Gemini CLI extension
 and an Agent Skill.
-Each one adds UberLLM's hosted MCP server (`https://api.uberllm.dev/mcp`,
-Streamable HTTP) and/or the `uberllm` skill, which knows how to set UberLLM up,
+Each one adds MartLLM's hosted MCP server (`https://api.martllm.com/mcp`,
+Streamable HTTP) and/or the `uberllm` skill, which knows how to set MartLLM up,
 pick a model and make images and videos. Nothing to build or run locally: the
 server is hosted, and it authenticates with your key as
 `Authorization: Bearer ull_...`.
 
 MCP tools: `list_models`, `get_model`, `quote`, `generate_image`, `edit_image`,
 `start_video`, `get_job`, `wait_job`, `balance`. A tool call is billed exactly
-like the same API request. Full reference: <https://uberllm.dev/docs/mcp>
+like the same API request. Full reference: <https://martllm.com/docs/mcp>
 
 **Claude Code plugin** (MCP server + skill). Inside Claude Code:
 
 ```
-/plugin marketplace add PSA-Team-source/uberllm
+/plugin marketplace add al-global-tech/martllm
 /plugin install uberllm@uberllm
 ```
 
@@ -51,7 +53,7 @@ your system's credential store. Set or change it later with
 **Codex plugin** (MCP server + skill):
 
 ```sh
-codex plugin marketplace add PSA-Team-source/uberllm
+codex plugin marketplace add al-global-tech/martllm
 codex plugin add uberllm@uberllm
 export UBERLLM_API_KEY=ull_...   # the MCP server reads the key from here
 ```
@@ -59,7 +61,7 @@ export UBERLLM_API_KEY=ull_...   # the MCP server reads the key from here
 **Gemini CLI extension** (MCP server + skill):
 
 ```sh
-gemini extensions install https://github.com/PSA-Team-source/uberllm
+gemini extensions install https://github.com/al-global-tech/martllm
 ```
 
 Gemini CLI asks for your API key on install and keeps it in your system
@@ -70,13 +72,13 @@ keychain (change it with `gemini extensions config uberllm`). If you skip it,
 Agent Skills), via [skills.sh](https://skills.sh):
 
 ```sh
-npx skills add PSA-Team-source/uberllm
+npx skills add al-global-tech/martllm
 ```
 
 **MCP server only, Claude Code:**
 
 ```sh
-claude mcp add --transport http uberllm https://api.uberllm.dev/mcp --header "Authorization: Bearer ull_..."
+claude mcp add --transport http uberllm https://api.martllm.com/mcp --header "Authorization: Bearer ull_..."
 ```
 
 **Cursor** (`~/.cursor/mcp.json`) and other clients that take a URL:
@@ -85,7 +87,7 @@ claude mcp add --transport http uberllm https://api.uberllm.dev/mcp --header "Au
 {
   "mcpServers": {
     "uberllm": {
-      "url": "https://api.uberllm.dev/mcp",
+      "url": "https://api.martllm.com/mcp",
       "headers": { "Authorization": "Bearer ull_..." }
     }
   }
@@ -102,7 +104,7 @@ instructions for Cline and other agents: [`llms-install.md`](llms-install.md).
   "mcpServers": {
     "uberllm": {
       "type": "streamableHttp",
-      "url": "https://api.uberllm.dev/mcp",
+      "url": "https://api.martllm.com/mcp",
       "headers": { "Authorization": "Bearer ull_..." },
       "disabled": false
     }
@@ -115,12 +117,12 @@ instructions for Cline and other agents: [`llms-install.md`](llms-install.md).
 ```json
 {
   "inputs": [
-    { "type": "promptString", "id": "uberllm-key", "description": "UberLLM API key (ull_...)", "password": true }
+    { "type": "promptString", "id": "uberllm-key", "description": "MartLLM API key (ull_...)", "password": true }
   ],
   "servers": {
     "uberllm": {
       "type": "http",
-      "url": "https://api.uberllm.dev/mcp",
+      "url": "https://api.martllm.com/mcp",
       "headers": { "Authorization": "Bearer ${input:uberllm-key}" }
     }
   }
@@ -135,7 +137,7 @@ instructions for Cline and other agents: [`llms-install.md`](llms-install.md).
   "mcpServers": {
     "uberllm": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://api.uberllm.dev/mcp", "--header", "Authorization:${UBERLLM_AUTH}"],
+      "args": ["-y", "mcp-remote", "https://api.martllm.com/mcp", "--header", "Authorization:${UBERLLM_AUTH}"],
       "env": { "UBERLLM_AUTH": "Bearer ull_..." }
     }
   }
@@ -150,7 +152,7 @@ as `dev.uberllm/mcp` ([`server.json`](server.json)).
 ```python
 from openai import OpenAI
 
-client = OpenAI(base_url="https://api.uberllm.dev/v1", api_key="ull_...")
+client = OpenAI(base_url="https://api.martllm.com/v1", api_key="ull_...")
 r = client.chat.completions.create(
     model="deepseek/deepseek-v4-flash",
     messages=[{"role": "user", "content": "Say hello in five words."}],
@@ -163,7 +165,7 @@ print(r.choices[0].message.content)
 ```python
 from anthropic import Anthropic
 
-client = Anthropic(base_url="https://api.uberllm.dev", api_key="ull_...")
+client = Anthropic(base_url="https://api.martllm.com", api_key="ull_...")
 m = client.messages.create(
     model="anthropic/claude-haiku-4.5",
     max_tokens=100,
@@ -173,7 +175,7 @@ print(m.content[0].text)
 ```
 
 Any chat model in the catalog works on both APIs. Model ids are the ids on
-<https://uberllm.dev/models>.
+<https://martllm.com/models>.
 
 ## Vercel AI SDK
 
@@ -184,7 +186,7 @@ import { generateText } from "ai";
 const uberllm = createOpenAICompatible({
   name: "uberllm",
   apiKey: process.env.UBERLLM_API_KEY,
-  baseURL: "https://api.uberllm.dev/v1",
+  baseURL: "https://api.martllm.com/v1",
   includeUsage: true,
 });
 
@@ -194,7 +196,7 @@ const { text } = await generateText({
 });
 ```
 
-Streaming, tool calls and images: <https://uberllm.dev/docs/ai-sdk>
+Streaming, tool calls and images: <https://martllm.com/docs/ai-sdk>
 
 ## More examples and packages
 
@@ -202,9 +204,9 @@ Streaming, tool calls and images: <https://uberllm.dev/docs/ai-sdk>
   LangChain, LlamaIndex, LiteLLM, Pydantic AI, CrewAI, Instructor, DSPy, the Vercel
   AI SDK, Mastra, Go, Rust, Spring AI, .NET and curl, plus images, video, music and
   speech. Each one was run against the live API.
-- [langchain-uberllm](https://github.com/PSA-Team-source/langchain-uberllm): `ChatUberLLM` for LangChain (Python).
-- [ai-sdk-provider-uberllm](https://github.com/PSA-Team-source/ai-sdk-provider-uberllm): UberLLM provider for the Vercel AI SDK.
-- [llm-uberllm](https://github.com/PSA-Team-source/llm-uberllm): plugin for Simon Willison's `llm` command-line tool.
+- [langchain-uberllm](https://github.com/al-global-tech/langchain-uberllm): `ChatUberLLM` for LangChain (Python).
+- [ai-sdk-provider-uberllm](https://github.com/al-global-tech/ai-sdk-provider-uberllm): MartLLM provider for the Vercel AI SDK.
+- [llm-uberllm](https://github.com/al-global-tech/llm-uberllm): plugin for Simon Willison's `llm` command-line tool.
 
 ## Claude Code
 
@@ -225,7 +227,7 @@ Streaming, tool calls and images: <https://uberllm.dev/docs/ai-sdk>
    {
      "apiKeyHelper": "cat ~/.uberllm/key",
      "env": {
-       "ANTHROPIC_BASE_URL": "https://api.uberllm.dev",
+       "ANTHROPIC_BASE_URL": "https://api.martllm.com",
        "CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY": "1"
      }
    }
@@ -235,7 +237,7 @@ Streaming, tool calls and images: <https://uberllm.dev/docs/ai-sdk>
 
 [`install/claude-code.sh`](install/claude-code.sh) (macOS, Linux) and
 [`install/claude-code.ps1`](install/claude-code.ps1) (Windows) are byte-for-byte
-the files served at `https://uberllm.dev/install/`. They sign you in through
+the files served at `https://martllm.com/install/`. They sign you in through
 the browser, save the key to a mode-600 file, merge `ANTHROPIC_BASE_URL` and an
 `apiKeyHelper` into your Claude Code settings (backing the file up first), and
 make one test request. `--uninstall` reverts it.
@@ -243,7 +245,7 @@ make one test request. `--uninstall` reverts it.
 Read it, check it, then run it:
 
 ```sh
-curl -fsSL https://uberllm.dev/install/claude-code.sh -o claude-code.sh
+curl -fsSL https://martllm.com/install/claude-code.sh -o claude-code.sh
 shasum -a 256 claude-code.sh   # compare with install/SHA256SUMS
 less claude-code.sh
 sh claude-code.sh              # add --project for this project only
@@ -257,11 +259,11 @@ sh claude-code.sh              # add --project for this project only
 If the file you downloaded does not match the sum above, do not run it, and
 tell us at support@uberllm.dev.
 
-Details: <https://uberllm.dev/docs/claude-code>
+Details: <https://martllm.com/docs/claude-code>
 
 ## Support
 
-support@uberllm.dev · [Privacy](https://uberllm.dev/privacy) · [Terms](https://uberllm.dev/terms)
+support@uberllm.dev · [Privacy](https://martllm.com/privacy) · [Terms](https://martllm.com/terms)
 
 ## License
 

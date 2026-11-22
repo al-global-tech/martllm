@@ -1,17 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "dev.uberllm/mcp",
-  "title": "UberLLM",
-  "description": "Make images and videos, price requests, list AI models and read your balance, from one API key.",
+  "name": "com.martllm/mcp",
+  "title": "MartLLM",
+  "description": "One API key for every AI model, usually below list price.",
   "version": "1.0.0",
-  "websiteUrl": "https://uberllm.dev/docs/mcp",
+  "websiteUrl": "https://martllm.com",
   "repository": {
-    "url": "https://github.com/PSA-Team-source/uberllm",
+    "url": "https://github.com/al-global-tech/martllm",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://uberllm.dev/favicon.svg",
+      "src": "https://martllm.com/favicon.svg",
       "mimeType": "image/svg+xml",
       "sizes": [
         "any"
@@ -21,16 +21,16 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://api.uberllm.dev/mcp",
+      "url": "https://api.martllm.com/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Your UberLLM API key, sent as a Bearer token. Create one at https://uberllm.dev/dashboard/keys",
+          "description": "Your MartLLM API key, sent as a Bearer token. Create one at https://martllm.com/dashboard/keys",
           "isRequired": true,
           "value": "Bearer {api_key}",
           "variables": {
             "api_key": {
-              "description": "UberLLM API key (starts with ull_)",
+              "description": "MartLLM API key (starts with ull_)",
               "isRequired": true,
               "isSecret": true,
               "placeholder": "ull_..."
