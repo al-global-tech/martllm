@@ -15,6 +15,20 @@ for that model, and costs what that provider charged for it.
 - Models and live prices: <https://martllm.com/models>
 - Docs: <https://martllm.com/docs>
 
+## Price per second, same model
+
+Seedance 2.5 video and Nano Banana Pro image edits, each platform's public list
+price on 28 Nov 2026 (no sign-up offers; card and top-up fees not included on
+any side). Live prices: <https://martllm.com/go/github-readme>
+
+| Model | MartLLM | VidLab | Replicate | Runway API | PiAPI |
+|---|---|---|---|---|---|
+| Seedance 2.5, 480p | **$0.0814/s** | $0.09/s | $0.1028/s | $0.20/s | $0.15/s |
+| Seedance 2.5, 720p | **$0.183/s** | $0.21/s | $0.2312/s | $0.30/s | $0.35/s |
+| Nano Banana Pro edit, 2K | **$0.0202** | $0.04 | – | – | – |
+
+<p align="center"><img src="assets/price-comparison-2026-11-28.png" width="720" alt="MartLLM API vs other platforms: Seedance 2.5 and Nano Banana Pro prices"></p>
+
 This repository holds the public tooling: plugins for Claude Code and Codex, a
 Gemini CLI extension,
 the `uberllm` agent skill, the Claude Code installer with its checksums, and
