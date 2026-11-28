@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "martllm"
+version = "0.2.0"
+description = "Tiny Python client for MartLLM (formerly UberLLM): one OpenAI-compatible API key for every AI model. No dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "MartLLM", email = "contact@martllm.com" }]
+keywords = ["martllm", "uberllm", "llm", "openai", "anthropic", "llm-gateway", "ai", "inference"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://martllm.com"
+Documentation = "https://martllm.com/docs/quickstart"
+Repository = "https://github.com/al-global-tech/martllm/tree/main/sdk/python"
+Issues = "https://github.com/al-global-tech/martllm/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["martllm"]
+
+[tool.hatch.build.targets.sdist]
+include = ["martllm/", "tests/", "README.md", "LICENSE"]

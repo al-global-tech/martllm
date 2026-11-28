@@ -1,0 +1,3 @@
+# Copied from ../typescript/src by `npm pack` / `npm publish` (prepack). Edit the code there.
+src/
+*.tgz

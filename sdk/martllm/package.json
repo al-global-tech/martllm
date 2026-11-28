@@ -1,0 +1,52 @@
+{
+  "name": "martllm",
+  "version": "0.2.1",
+  "description": "MartLLM (formerly UberLLM): one OpenAI- and Anthropic-compatible API key for every AI model. `npx martllm init` sets up Claude Code, Codex, OpenCode and other coding tools; also a tiny JS client.",
+  "keywords": [
+    "martllm",
+    "uberllm",
+    "llm",
+    "openai",
+    "anthropic",
+    "claude-code",
+    "codex",
+    "opencode",
+    "llm-gateway",
+    "openrouter-alternative",
+    "cli",
+    "ai",
+    "inference"
+  ],
+  "homepage": "https://martllm.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/al-global-tech/martllm.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "martllm": "src/cli/index.mjs",
+    "uberllm": "src/cli/index.mjs"
+  },
+  "scripts": {
+    "prepack": "rm -rf src && cp -R ../typescript/src src",
+    "test": "npm --prefix ../typescript test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./cli": "./src/cli/index.mjs"
+  }
+}

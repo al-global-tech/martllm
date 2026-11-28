@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "martllm-haystack"
+version = "0.1.0"
+description = "Haystack chat generator for MartLLM, an OpenAI-compatible marketplace of third-party model providers"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "MartLLM", email = "contact@martllm.com" }]
+dependencies = ["haystack-ai>=2.23.0"]
+
+[project.urls]
+Documentation = "https://martllm.com/docs/quickstart"
+Repository = "https://github.com/al-global-tech/martllm/tree/main/integrations/martllm-haystack"
+Issues = "https://github.com/al-global-tech/martllm/issues"
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/haystack_integrations"]
+
+[tool.pytest.ini_options]
+markers = ["integration: needs MARTLLM_API_KEY and calls the live API"]

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llama-index-llms-martllm"
+version = "0.1.0"
+description = "llama-index llms integration for MartLLM, an OpenAI-compatible marketplace of third-party model providers"
+authors = [{name = "MartLLM", email = "contact@martllm.com"}]
+requires-python = ">=3.11,<4.0"
+readme = "README.md"
+license = "MIT"
+dependencies = [
+    "llama-index-core>=0.13.0,<0.15",
+    "llama-index-llms-openai-like>=0.8.0,<0.10",
+]
+
+[project.urls]
+Documentation = "https://martllm.com/docs/quickstart"
+Repository = "https://github.com/al-global-tech/martllm/tree/main/integrations/llama-index-llms-martllm"
+Issues = "https://github.com/al-global-tech/martllm/issues"
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.hatch.build.targets.sdist]
+include = ["llama_index/"]
+
+[tool.hatch.build.targets.wheel]
+include = ["llama_index/"]
+
+[tool.llamahub]
+contains_example = false
+import_path = "llama_index.llms.martllm"
+
+[tool.llamahub.class_authors]
+MartLLM = "MartLLM"

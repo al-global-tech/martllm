@@ -1,0 +1,32 @@
+{
+  "name": "uberllm",
+  "version": "0.3.0",
+  "description": "Old name of the npm package martllm (MartLLM, formerly UberLLM). This version installs martllm and passes everything to it, so `npx uberllm init` and `import { UberLLM } from 'uberllm'` keep working. New installs: npm i martllm.",
+  "keywords": ["martllm", "uberllm", "llm", "openai", "anthropic", "llm-gateway", "ai", "inference"],
+  "homepage": "https://martllm.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/al-global-tech/martllm.git",
+    "directory": "sdk/uberllm"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "uberllm": "src/cli/index.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./cli": "./src/cli/index.mjs"
+  },
+  "dependencies": {
+    "martllm": "^0.2.1"
+  }
+}

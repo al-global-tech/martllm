@@ -1,0 +1,244 @@
+[
+ {
+  "id": "venice-ai",
+  "name": "Venice AI",
+  "base_url": "https://api.venice.ai/api/v1",
+  "trusted": true
+ },
+ {
+  "id": "bankr",
+  "name": "Bankr",
+  "base_url": "https://llm.bankr.bot/v1",
+  "trusted": true
+ },
+ {
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "base_url": "https://openrouter.ai/api/v1",
+  "trusted": true,
+  "key_prefix": "sk-or-v1-"
+ },
+ {
+  "id": "typesafe",
+  "name": "TypeSafe",
+  "base_url": "https://api.typesafe.ai/v1",
+  "trusted": true
+ },
+ {
+  "id": "amazon-bedrock",
+  "name": "Amazon Bedrock",
+  "base_url": "https://bedrock-mantle.us-east-2.api.aws/v1",
+  "trusted": true
+ },
+ {
+  "id": "uncensored-ai",
+  "name": "Uncensored AI",
+  "base_url": "https://api.uncensored.com/api/v1",
+  "trusted": true
+ },
+ {
+  "id": "together-ai",
+  "name": "Together AI",
+  "base_url": "https://api.together.xyz/v1",
+  "trusted": true
+ },
+ {
+  "id": "fireworks-ai",
+  "name": "Fireworks AI",
+  "base_url": "https://api.fireworks.ai/inference/v1",
+  "trusted": true
+ },
+ {
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "base_url": "https://api.deepseek.com/v1",
+  "trusted": true
+ },
+ {
+  "id": "mistral-ai",
+  "name": "Mistral AI",
+  "base_url": "https://api.mistral.ai/v1",
+  "trusted": true
+ },
+ {
+  "id": "groq",
+  "name": "Groq",
+  "base_url": "https://api.groq.com/openai/v1",
+  "trusted": true,
+  "key_prefix": "gsk_"
+ },
+ {
+  "id": "mordiem",
+  "name": "Mordiem",
+  "base_url": "https://api.mordiem.com/api/v1",
+  "trusted": true
+ },
+ {
+  "id": "z-ai",
+  "name": "Z.ai",
+  "base_url": "https://api.z.ai/api/paas/v4",
+  "trusted": true
+ },
+ {
+  "id": "z-ai-coding",
+  "name": "Z.ai Coding",
+  "base_url": "https://api.z.ai/api/coding/paas/v4",
+  "trusted": true
+ },
+ {
+  "id": "engy-ai",
+  "name": "Engy.ai",
+  "base_url": "https://api.engy.ai/v1",
+  "trusted": true
+ },
+ {
+  "id": "concentrate-ai",
+  "name": "Concentrate.ai",
+  "base_url": "https://api.concentrate.ai/v1",
+  "trusted": true
+ },
+ {
+  "id": "morpheus",
+  "name": "Morpheus",
+  "base_url": "https://api.mor.org/api/v1",
+  "trusted": false
+ },
+ {
+  "id": "akashml",
+  "name": "AkashML",
+  "base_url": "https://api.akashml.com/v1",
+  "trusted": true
+ },
+ {
+  "id": "ollama-cloud",
+  "name": "Ollama Cloud",
+  "base_url": "https://ollama.com/v1",
+  "trusted": false
+ },
+ {
+  "id": "cheaperinference",
+  "name": "CheaperInference",
+  "base_url": "https://api.cheaperinference.com/v1",
+  "trusted": false
+ },
+ {
+  "id": "capminal-gateway",
+  "name": "Capminal Gateway",
+  "base_url": "https://gw.capminal.ai/api/inference/v1",
+  "trusted": true
+ },
+ {
+  "id": "jatevo",
+  "name": "Jatevo",
+  "base_url": "https://jatevo.ai/v1",
+  "trusted": false
+ },
+ {
+  "id": "jatevo-api-gateway",
+  "name": "Jatevo API Gateway",
+  "base_url": "https://api.jatevo.ai/v1",
+  "trusted": false
+ },
+ {
+  "id": "aiflow-arcflow",
+  "name": "Aiflow / Arcflow",
+  "base_url": "https://api.tryaiflow.io/v1",
+  "trusted": false
+ },
+ {
+  "id": "dolphin",
+  "name": "Dolphin",
+  "base_url": "https://lighthouse.dphn.ai/run/text-v/v1",
+  "trusted": false
+ },
+ {
+  "id": "alibaba-dashscope-china",
+  "name": "Alibaba DashScope — China",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "trusted": true
+ },
+ {
+  "id": "meta-model-api",
+  "name": "Meta Model API",
+  "base_url": "https://api.meta.ai/v1",
+  "trusted": true
+ },
+ {
+  "id": "blazeapi",
+  "name": "BlazeAPI",
+  "base_url": "https://api.blazeapi.org/paid/v1",
+  "trusted": false
+ },
+ {
+  "id": "inferhub",
+  "name": "InferHub",
+  "base_url": "https://api.inferhub.dev/v1",
+  "trusted": false
+ },
+ {
+  "id": "moonshot-ai-kimi",
+  "name": "Moonshot AI / Kimi",
+  "base_url": "https://api.moonshot.ai/v1",
+  "trusted": false
+ },
+ {
+  "id": "neuralwatt",
+  "name": "NeuralWatt",
+  "base_url": "https://api.neuralwatt.com/v1",
+  "trusted": false
+ },
+ {
+  "id": "oneapi",
+  "name": "OneAPI",
+  "base_url": "https://api.oneapi.id/v1",
+  "trusted": false
+ },
+ {
+  "id": "orbio",
+  "name": "Orbio",
+  "base_url": "https://api.orbio.so/api/v1",
+  "trusted": false
+ },
+ {
+  "id": "pareto-inference",
+  "name": "Pareto Inference",
+  "base_url": "https://api.paretoinference.com/v1",
+  "trusted": false
+ },
+ {
+  "id": "dot",
+  "name": "Dot",
+  "base_url": "https://api.usedot.xyz/agent/v1",
+  "trusted": false
+ },
+ {
+  "id": "baseten",
+  "name": "Baseten",
+  "base_url": "https://inference.baseten.co/v1",
+  "trusted": false
+ },
+ {
+  "id": "kairence-neuron",
+  "name": "Kairence (NEURON)",
+  "base_url": "https://api.kairence.ai/api/v1",
+  "trusted": false
+ },
+ {
+  "id": "0g-compute-router",
+  "name": "0G Compute Router",
+  "base_url": "https://router-api.0g.ai/v1",
+  "trusted": false
+ },
+ {
+  "id": "nararouter",
+  "name": "NaraRouter",
+  "base_url": "https://router.bynara.id/v1",
+  "trusted": false
+ },
+ {
+  "id": "softforge",
+  "name": "SoftForge",
+  "base_url": "https://softforge.cc/v1",
+  "trusted": false
+ }
+]

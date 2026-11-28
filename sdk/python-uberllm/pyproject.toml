@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uberllm"
+version = "0.2.0"
+description = "Old name of the martllm package (UberLLM is now MartLLM). Installs martllm and gives the same client; new installs: pip install martllm."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "MartLLM", email = "contact@martllm.com" }]
+keywords = ["martllm", "uberllm", "llm", "openai"]
+dependencies = ["martllm>=0.2.0"]
+classifiers = ["Development Status :: 7 - Inactive", "Programming Language :: Python :: 3"]
+
+[project.urls]
+Homepage = "https://martllm.com"
+Repository = "https://github.com/al-global-tech/martllm/tree/main/sdk/python-uberllm"
+
+[tool.hatch.build.targets.wheel]
+packages = ["uberllm"]
