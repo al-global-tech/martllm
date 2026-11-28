@@ -8,7 +8,7 @@ API=https://api.uberllm.dev/v1
 AUTH="Authorization: Bearer $UBERLLM_API_KEY"
 PROMPT="${1:-a paper boat drifting down a rainy street, cinematic}"
 BODY=$(jq -n --arg p "$PROMPT" '{
-  model: "fal-ai/veo3.1/lite",
+  model: "google/veo-3.1-lite",
   prompt: $p,
   duration_seconds: 4,
   resolution: "720p",

@@ -39,7 +39,7 @@ def check(r: httpx.Response) -> dict:
     return r.json()
 
 job_request = {
-    "model": os.environ.get("UBERLLM_VIDEO_MODEL", "fal-ai/veo3.1/lite"),
+    "model": os.environ.get("UBERLLM_VIDEO_MODEL", "google/veo-3.1-lite"),
     "prompt": " ".join(sys.argv[1:]) or "a paper boat drifting down a rainy street, cinematic",
     "duration_seconds": 4,
     "resolution": "720p",
