@@ -17,17 +17,26 @@ for that model, and costs what that provider charged for it.
 
 ## Price per second, same model
 
-Seedance 2.5 video and Nano Banana Pro image edits, each platform's public list
-price on 28 Nov 2026 (no sign-up offers; card and top-up fees not included on
-any side). Live prices: <https://martllm.com/go/github-readme>
+Seedance 2.5 video, per second of finished video. Other platforms: their public
+list price, checked 28-29 Nov 2026 (no sign-up offers). MartLLM: live market
+price on 5 Dec 2026. Card and top-up fees are not included on any side.
+Live table with the date each price was checked:
+<https://martllm.com/seedance-2-5-api-price>
 
-| Model | MartLLM | VidLab | Replicate | Runway API | PiAPI |
-|---|---|---|---|---|---|
-| Seedance 2.5, 480p | **$0.0814/s** | $0.09/s | $0.1028/s | $0.20/s | $0.15/s |
-| Seedance 2.5, 720p | **$0.183/s** | $0.21/s | $0.2312/s | $0.30/s | $0.35/s |
-| Nano Banana Pro edit, 2K | **$0.0202** | $0.04 | – | – | – |
+| Model | MartLLM | VidLab | Replicate | ByteDance (official) | Runway API | PiAPI |
+|---|---|---|---|---|---|---|
+| Seedance 2.5, 480p | **$0.0794/s** | $0.09/s | $0.1028/s | $0.103/s | $0.20/s | $0.15/s |
+| Seedance 2.5, 720p | **$0.1786/s** | $0.21/s | $0.2312/s | $0.231/s | $0.30/s | $0.35/s |
 
-<p align="center"><img src="assets/price-comparison-2026-11-28.png" width="720" alt="MartLLM API vs other platforms: Seedance 2.5 and Nano Banana Pro prices"></p>
+More price comparisons, each with the providers' own prices and the date they
+were checked:
+
+- [Cheapest DeepSeek V4 API](https://martllm.com/cheapest-deepseek-api)
+- [Cheapest Claude API](https://martllm.com/cheapest-claude-api)
+- [Cheapest Gemini API](https://martllm.com/cheapest-gemini-api)
+- [Cheapest Kimi API](https://martllm.com/cheapest-kimi-api) and [GLM API](https://martllm.com/cheapest-glm-api)
+- [Cheapest Seedance API](https://martllm.com/cheapest-seedance-api) and [video API prices by provider](https://martllm.com/video-api-pricing)
+- [OpenRouter alternative](https://martllm.com/openrouter-alternative)
 
 This repository holds the public tooling: plugins for Claude Code and Codex, a
 Gemini CLI extension,
