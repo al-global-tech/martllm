@@ -143,6 +143,10 @@ instructions for Cline and other agents: [`llms-install.md`](llms-install.md).
 }
 ```
 
+**Claude app (claude.ai or Claude Desktop), sign in, no key:** Settings → Connectors → Add custom connector,
+paste `https://api.martllm.com/mcp/connect`, sign in and press Allow. Then ask Claude for a video or a picture.
+Guide: [Claude app](https://martllm.com/docs/claude-app?ref=github:martllm).
+
 **Claude Desktop** (Settings → Developer → Edit Config), through
 [`mcp-remote`](https://www.npmjs.com/package/mcp-remote):
 
